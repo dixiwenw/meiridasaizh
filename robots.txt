@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dixiwenw.github.io/meiridasaizh/sitemap.xml
